@@ -25,3 +25,8 @@ QHeaderView::section { background-color: #1b2a3b; color: #b7c2cf; border: none; 
 QTextEdit, QLineEdit { background-color: #111923; border: 1px solid #26384d; border-radius: 8px; padding: 8px; selection-background-color: #365069; }
 QProgressBar { border: 1px solid #26384d; border-radius: 6px; text-align: center; background-color: #111923; }
 QProgressBar::chunk { background-color: #65c9ff; border-radius: 5px; }
+
+#ChartPanel { background-color: #111d2e; border: 1px solid #263a55; border-radius: 12px; }
+#ChartTitle { color: #c9d7e8; font-weight: bold; padding: 8px; }
+#ChartValue { color: #65c9ff; font-size: 19pt; font-weight: bold; }
+#ProcessTable { background-color: #111923; alternate-background-color: #151d28; gridline-color: #26384d; border: 1px solid #26384d; }
