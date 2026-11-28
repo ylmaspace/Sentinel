@@ -1,32 +1,38 @@
-/* SENTINEL dark operations theme — conservative Qt stylesheet syntax */
-QWidget { background-color: #0b1220; color: #e6edf7; font-family: "Segoe UI"; font-size: 10pt; }
-QMainWindow { background-color: #0b1220; }
-#Header { background-color: #101b2c; color: #eaf2ff; font-size: 11pt; font-weight: bold; padding: 14px; border-bottom: 1px solid #253650; }
-#Footer { color: #8193aa; background-color: #08101b; padding: 8px; border-top: 1px solid #253650; }
-#PageTitle { font-size: 22pt; font-weight: bold; color: #f4f7fb; padding: 8px 0; }
-#Muted { color: #91a2b9; }
-#EmptyState { color: #91a2b9; background-color: #111d2e; padding: 18px; border: 1px dashed #344761; border-radius: 10px; }
-#InfoCard { background-color: #121e30; border: 1px solid #263a55; border-radius: 12px; }
-#CardHeading { color: #91a2b9; font-size: 9pt; font-weight: bold; }
-#CardValue { color: #65c9ff; font-size: 25pt; font-weight: bold; }
-#CardDetail { color: #8ea1b9; font-size: 9pt; }
-#AccentCard { background-color: #11253a; border: 1px solid #2d5778; border-radius: 14px; }
-#AccentTitle { color: #f4f7fb; font-size: 16pt; font-weight: bold; }
-#AccentText { color: #a7bdd3; }
-#StatusBadge { background-color: #263a55; color: #c4d7ed; border-radius: 8px; padding: 6px 10px; font-weight: bold; }
-#NavButton { text-align: left; padding: 12px 14px; border: 1px solid transparent; border-radius: 8px; color: #a9bad0; background-color: #101a29; }
-#NavButton:hover { background-color: #1b2b40; color: #ffffff; }
-#NavButton:checked { background-color: #17314b; color: #68caff; border: 1px solid #315a7a; }
-QPushButton { background-color: #1c3855; color: #ffffff; border: 1px solid #315a7a; border-radius: 8px; padding: 10px 14px; font-weight: bold; }
-QPushButton:hover { background-color: #285071; }
-QPushButton:disabled { color: #718096; background-color: #18212c; }
-QTableWidget { background-color: #111923; alternate-background-color: #151d28; gridline-color: #26384d; border: 1px solid #26384d; border-radius: 8px; }
-QHeaderView::section { background-color: #1b2a3b; color: #b7c2cf; border: none; padding: 8px; }
-QTextEdit, QLineEdit { background-color: #111923; border: 1px solid #26384d; border-radius: 8px; padding: 8px; selection-background-color: #365069; }
-QProgressBar { border: 1px solid #26384d; border-radius: 6px; text-align: center; background-color: #111923; }
+/* SENTINEL palette: neutral dark, green/amber/red only for explicitly labeled states */
+QWidget { background-color: #07090d; color: #edf2f7; font-family: "Segoe UI"; font-size: 10pt; }
+QMainWindow { background-color: #07090d; }
+#Header { background-color: #10151d; color: #ffffff; font-size: 12pt; font-weight: bold; padding: 14px; border-bottom: 1px solid #252e3b; }
+#Footer { color: #94a3b8; background-color: #080b10; padding: 8px; border-top: 1px solid #252e3b; }
+#PageTitle { font-size: 24pt; font-weight: bold; color: #ffffff; padding: 8px 0; }
+#Muted { color: #a4afbd; }
+#EmptyState { color: #a4afbd; background-color: #111720; padding: 18px; border: 1px dashed #354252; border-radius: 12px; }
+#InfoCard { background-color: #111720; border: 1px solid #273344; border-radius: 12px; }
+#CardHeading { color: #a5b1c0; font-size: 9pt; font-weight: bold; }
+#CardValue { color: #f3f6fb; font-size: 24pt; font-weight: bold; }
+#CardDetail { color: #9aa8b8; font-size: 9pt; }
+#AccentCard { background-color: #101a25; border: 1px solid #35516d; border-radius: 14px; }
+#AccentTitle { color: #ffffff; font-size: 17pt; font-weight: bold; }
+#AccentText { color: #bac8d8; }
+#StatusBadge { background-color: #142a21; color: #6de0a5; border: 1px solid #286747; border-radius: 9px; padding: 6px 10px; font-weight: bold; }
+#NavButton { text-align: left; padding: 12px 14px; border: 1px solid transparent; border-radius: 9px; color: #aab8c9; background-color: #10151d; }
+#NavButton:hover { background-color: #1b2532; color: #ffffff; }
+#NavButton:checked { background-color: #172a3d; color: #66c6ff; border: 1px solid #365a79; }
+QPushButton { background-color: #172b3e; color: #ffffff; border: 1px solid #34516b; border-radius: 9px; padding: 10px 14px; font-weight: bold; }
+QPushButton:hover { background-color: #23435f; }
+QPushButton:disabled { color: #738092; background-color: #141a22; }
+QTableWidget { background-color: #10151d; alternate-background-color: #151c26; gridline-color: #273344; border: 1px solid #273344; border-radius: 9px; selection-background-color: #1b3853; }
+QHeaderView::section { background-color: #1b2532; color: #d3deeb; border: none; padding: 8px; }
+QTextEdit, QLineEdit { background-color: #10151d; border: 1px solid #273344; border-radius: 8px; padding: 8px; selection-background-color: #365069; }
+QProgressBar { border: 1px solid #273344; border-radius: 6px; text-align: center; background-color: #10151d; }
 QProgressBar::chunk { background-color: #65c9ff; border-radius: 5px; }
-
-#ChartPanel { background-color: #111d2e; border: 1px solid #263a55; border-radius: 12px; }
-#ChartTitle { color: #c9d7e8; font-weight: bold; padding: 8px; }
-#ChartValue { color: #65c9ff; font-size: 19pt; font-weight: bold; }
-#ProcessTable { background-color: #111923; alternate-background-color: #151d28; gridline-color: #26384d; border: 1px solid #26384d; }
+#ChartPanel { background-color: #111720; border: 1px solid #273344; border-radius: 12px; }
+#ChartTitle { color: #d5deea; font-weight: bold; padding: 8px; }
+#ChartValue { font-size: 21pt; font-weight: bold; padding-left: 8px; }
+#ChartValueLow { color: #55d98b; font-size: 21pt; font-weight: bold; padding-left: 8px; }
+#ChartValueMedium { color: #f5c451; font-size: 21pt; font-weight: bold; padding-left: 8px; }
+#ChartValueHigh { color: #ff6577; font-size: 21pt; font-weight: bold; padding-left: 8px; }
+#ProcessTable { background-color: #10151d; alternate-background-color: #151c26; gridline-color: #273344; border: 1px solid #273344; }
+#SectionHeader { font-size: 14pt; font-weight: bold; color: #eaf2fa; padding: 5px; }
+#SuccessPill { background-color: #142a21; color: #70e3a8; border: 1px solid #286747; padding: 5px 8px; border-radius: 8px; }
+#WarningPill { background-color: #302719; color: #f5c451; border: 1px solid #72552b; padding: 5px 8px; border-radius: 8px; }
+#DangerPill { background-color: #321a21; color: #ff7180; border: 1px solid #773543; padding: 5px 8px; border-radius: 8px; }
