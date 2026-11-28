@@ -26,3 +26,29 @@ QHeaderView::section { background: #1b2a3b; color: #b7c2cf; border: none; paddin
 QTextEdit, QLineEdit { background: #111923; border: 1px solid #26384d; border-radius: 6px; padding: 8px; selection-background-color: #365069; }
 QProgressBar { border: 1px solid #26384d; border-radius: 6px; text-align: center; background: #111923; }
 QProgressBar::chunk { background: #f0aa3c; }
+
+/* Structured scan-result presentation */
+#ResultCard {
+    background: #172231;
+    border: 1px solid #2b4057;
+    border-radius: 12px;
+    padding: 8px;
+}
+#CardContent {
+    color: #edf2f7;
+    font-size: 13px;
+    padding: 4px 2px;
+}
+#WarningBanner {
+    background: #382b1b;
+    border: 1px solid #a87328;
+    border-radius: 12px;
+    padding: 10px;
+}
+#InfoBanner {
+    background: #172b3b;
+    border: 1px solid #365069;
+    border-radius: 12px;
+    padding: 10px;
+}
+QScrollArea { border: none; background: transparent; }
