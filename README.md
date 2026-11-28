@@ -6,9 +6,13 @@ Sentinel is a Windows-oriented, local-first analysis-support desktop application
 
 Initial development build (0.1.0). The Qt application, local SHA-256/static identification, scan history, explicit hash-based trust registry, deterministic explanation, simulated integration/lab states, tests, and packaging templates are included. The optional VirusTotal adapter is hash-only and not enabled by the UI. No external API or installer has been tested/built as part of this source repository.
 
+## Experimental analysis suite
+
+See [docs/analysis-suite.md](docs/analysis-suite.md) for coverage/confidence metrics, passive file inspection, and the read-only Windows system snapshot adapter. These modules are experimental and are not yet integrated into the graphical UI.
+
 ## Safety and limitations
 
-Sentinel never executes, modifies, deletes, quarantines, blocks, or automatically uploads a selected file. It does not change Microsoft Defender, Windows security settings, or install services. Static checks are deliberately limited; no indicators does not mean safe. Digital signature verification, external AI, real reputation lookups in the interface, and behavioral sandboxing are unavailable. The lab is fictional demonstration only.
+Sentinel never executes, modifies, deletes, quarantines, blocks, or automatically uploads a selected file. It does not change Microsoft Defender, Windows security settings, or install services. Static checks are deliberately limited; no indicators does not mean safe. Behavioral sandboxing is unavailable. Trust is a user decision, not a safety guarantee.
 
 ## Developer installation
 
@@ -37,14 +41,7 @@ python -m pip install -e ".[dev]"
 pyinstaller packaging/sentinelcore.spec
 ```
 
-This produces a build artifact only when executed in a suitable Windows/PyInstaller environment. The Inno Setup configuration is a template; no finished or tested installer is included.
-
-## Roadmap
-
-- Reviewed, platform-native signature verification.
-- Optional credential-store-backed reputation setting, explicit disclosure and tested API behavior.
-- User-reviewed independent sandbox integration (not sample execution in Sentinel).
-- Accessibility/localization polish and Windows release validation.
+This produces a build artifact only when executed in a suitable Windows/PyInstaller environment.
 
 ## Principles
 
