@@ -41,7 +41,7 @@ class MainWindow(QMainWindow):
             TrustView(self.trust),
             SettingsView(),
         ]
-        labels = ["Overview", "File Scanner", "Process Monitor", "Reports", "Trust Registry", "Settings"]
+        labels = ["◈  Overview", "⌕  File Scanner", "◉  Process Monitor", "▤  Reports", "◆  Trust Registry", "⚙  Settings"]
         for index, (label, page) in enumerate(zip(labels, self.pages)):
             button = QPushButton(label)
             button.setObjectName("NavButton")
